@@ -1,0 +1,41 @@
+[
+  {
+    "id": "EF-001",
+    "prompt": "Explain three benefits of using Python for data science.",
+    "required_items": [
+      "data analysis",
+      "automation",
+      "visualization"
+    ],
+    "metadata": {
+      "category": "technical_explanation",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "id": "EF-002",
+    "prompt": "Explain why reproducible experiments are important in machine learning.",
+    "required_items": [
+      "consistent results",
+      "transparency",
+      "verification"
+    ],
+    "metadata": {
+      "category": "machine_learning",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "id": "EF-003",
+    "prompt": "Explain three ways to improve the security of a web application.",
+    "required_items": [
+      "input validation",
+      "authentication",
+      "encryption"
+    ],
+    "metadata": {
+      "category": "cybersecurity",
+      "difficulty": "intermediate"
+    }
+  }
+]
